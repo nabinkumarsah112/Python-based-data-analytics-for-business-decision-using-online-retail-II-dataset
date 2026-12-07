@@ -1,0 +1,65 @@
+{
+  "headline": {
+    "sales_revenue": 19445766.997,
+    "invoices": 39472,
+    "identified_customers": 5851,
+    "products": 4894,
+    "countries": 43,
+    "avg_order_value": 492.64711686765304,
+    "median_order_value": 301.2,
+    "avg_items_per_invoice": 25.092647952979327,
+    "median_items_per_invoice": 15.0,
+    "return_value": 547898.19,
+    "return_invoices": 7402,
+    "return_share_of_sales": 0.02817570477341043,
+    "net_revenue": 18897868.807,
+    "revenue_share_without_customer_id": 0.13171786540459696
+  },
+  "time": {
+    "year1_revenue_dec2009_nov2010": 9396642.314,
+    "year2_revenue_dec2010_nov2011": 9632728.403,
+    "yoy_growth": 0.02512451587608666,
+    "share_sep_to_nov": 0.35879944951908543,
+    "peak_month": "2011-11",
+    "peak_month_revenue": 1452115.98,
+    "saturday_revenue": 9803.05,
+    "closure_weeks": [
+      "2009-12-28",
+      "2010-12-27"
+    ]
+  },
+  "country": {
+    "uk_share": 0.8540445973955222,
+    "top5": {
+      "United Kingdom": 0.854,
+      "EIRE": 0.0321,
+      "Netherlands": 0.0283,
+      "Germany": 0.0196,
+      "France": 0.016
+    },
+    "countries_with_sales": 43
+  },
+  "products": {
+    "top20pct_products_revenue_share": 0.7850480483672948,
+    "n_products": 4894
+  },
+  "h1": {
+    "identified_customers": 5851,
+    "top20_share": 0.7695603798191994,
+    "top20_ci95": [
+      0.7396195500603682,
+      0.7969536431820955
+    ],
+    "gini": 0.7384873270119882,
+    "gini_ci95": [
+      0.7059681546168861,
+      0.7682622427316744
+    ],
+    "top10_share": 0.6355690638241462,
+    "top1_share": 0.3159084538256381,
+    "top20_share_net_of_returns_sensitivity": 0.7678059085213506,
+    "customers_for_50pct_revenue": 266,
+    "supported": true,
+    "rule": "supported if the point estimate and the lower bound of the 95% bootstrap interval both exceed 0.50"
+  }
+}

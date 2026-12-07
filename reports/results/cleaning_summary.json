@@ -1,0 +1,17 @@
+{
+  "sales_lines": 1003357,
+  "sales_invoices": 39516,
+  "sales_customers": 5852,
+  "sales_products": 4895,
+  "sales_countries": 43,
+  "sales_revenue": 19643861.637,
+  "sales_revenue_no_customer": 2575278.9,
+  "share_sales_revenue_no_customer": 0.13109840354145844,
+  "share_sales_lines_no_customer": 0.22600231024450917,
+  "return_lines": 17915,
+  "return_invoices": 7406,
+  "return_value": 716462.57,
+  "net_revenue": 18927399.066999998,
+  "first_date": "2009-12-01 07:45:00",
+  "last_date": "2011-12-09 12:50:00"
+}

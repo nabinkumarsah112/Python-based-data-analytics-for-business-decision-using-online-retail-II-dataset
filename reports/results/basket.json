@@ -1,0 +1,38 @@
+{
+  "baskets_period_a": 18035,
+  "baskets_period_b": 18234,
+  "split_date": "2010-12-01",
+  "min_confidence": 0.3,
+  "min_lift": 1.2,
+  "max_itemset_length": 3,
+  "support_search": [
+    {
+      "min_support": 0.01,
+      "frequent_items": 775,
+      "rules_lift_ge_threshold": 613
+    }
+  ],
+  "min_support_used": 0.01,
+  "rules_found": 613,
+  "h3": {
+    "rules_with_lift_ge_threshold": 613,
+    "top_n": 20,
+    "top_n_valid_in_period_b": 10,
+    "share_top_n_valid": 0.5,
+    "all_rules_valid_share": 0.5938009787928222,
+    "median_lift_top_n_period_a": 41.14465380013995,
+    "median_lift_top_n_period_b": 35.73543376797262,
+    "supplementary_top_n_lift_ge_threshold_in_b": 20,
+    "supplementary_top_n_support_ge_min_in_b": 10,
+    "supported": false,
+    "rule": "supported if rules with lift >= 1.2 exist and more than half of the top 20 remain valid in period B"
+  },
+  "decision_inputs": {
+    "valid_rules": 364,
+    "baskets_with_open_suggestion_b": 13808,
+    "share_baskets_with_open_suggestion_b": 0.757266644729626,
+    "mean_hit_rate_valid_rules_b": 0.5076558848863827,
+    "mean_base_rate_consequent_b": 0.06741692551169352,
+    "mean_lift_valid_rules_b": 9.696118033273178
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "cutoff": "2011-09-05",
+  "customers": 5240,
+  "holdout_window_days": 91,
+  "k_selection": {
+    "chosen_k": 4,
+    "silhouette_at_chosen_k": 0.37903290466040507,
+    "best_k_overall": 2,
+    "best_silhouette_overall": 0.4535013770337053,
+    "rule": "highest silhouette among k >= 3"
+  },
+  "stability": {
+    "seeds": 20,
+    "mean_ari_vs_reference": 0.9929687868317151,
+    "min_ari_vs_reference": 0.9688707808751055
+  },
+  "h2": {
+    "kruskal_h": 1520.4243192972647,
+    "p_value": 0.0,
+    "epsilon_squared": 0.2898060197282782,
+    "n": 5240,
+    "k": 4,
+    "pairs_significant": 5,
+    "pairs_total": 6,
+    "supported": true,
+    "rule": "supported if Kruskal-Wallis p < 0.05 on spend in the 13 weeks after the cut-off"
+  },
+  "sensitivity_without_top1pct": {
+    "customers_kept": 5187,
+    "silhouette": 0.3794310748688744,
+    "ari_vs_full_model_on_kept_customers": 0.887656180216826
+  },
+  "segments": [
+    {
+      "segment": "S1",
+      "customers": 859,
+      "median_recency_days": 24.0,
+      "median_frequency": 14.0,
+      "median_monetary": 5255.83,
+      "mean_monetary": 10634.5907,
+      "share_of_past_revenue": 0.6736,
+      "mean_holdout_spend": 2086.0753,
+      "median_holdout_spend": 883.22,
+      "share_of_holdout_revenue": 0.6541,
+      "share_bought_in_holdout": 0.8545,
+      "share_of_customers": 0.1639
+    },
+    {
+      "segment": "S2",
+      "customers": 1526,
+      "median_recency_days": 171.0,
+      "median_frequency": 5.0,
+      "median_monetary": 1451.11,
+      "mean_monetary": 2022.0704,
+      "share_of_past_revenue": 0.2275,
+      "mean_holdout_spend": 330.0228,
+      "median_holdout_spend": 0.0,
+      "share_of_holdout_revenue": 0.1838,
+      "share_bought_in_holdout": 0.464,
+      "share_of_customers": 0.2912
+    },
+    {
+      "segment": "S3",
+      "customers": 756,
+      "median_recency_days": 32.0,
+      "median_frequency": 3.0,
+      "median_monetary": 637.685,
+      "mean_monetary": 827.9893,
+      "share_of_past_revenue": 0.0462,
+      "mean_holdout_spend": 361.4324,
+      "median_holdout_spend": 106.29,
+      "share_of_holdout_revenue": 0.0997,
+      "share_bought_in_holdout": 0.5423,
+      "share_of_customers": 0.1443
+    },
+    {
+      "segment": "S4",
+      "customers": 2099,
+      "median_recency_days": 322.0,
+      "median_frequency": 1.0,
+      "median_monetary": 292.01,
+      "mean_monetary": 340.4424,
+      "share_of_past_revenue": 0.0527,
+      "mean_holdout_spend": 81.3808,
+      "median_holdout_spend": 0.0,
+      "share_of_holdout_revenue": 0.0624,
+      "share_bought_in_holdout": 0.2001,
+      "share_of_customers": 0.4006
+    }
+  ]
+}

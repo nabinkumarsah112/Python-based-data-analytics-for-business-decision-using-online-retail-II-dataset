@@ -1,0 +1,5 @@
+decision,owner,analytical_result,baseline,measured_outcome
+Whom to contact first in a retention campaign,Marketing manager,random_forest repeat-purchase score (top 20% of customers),Recency-only ranking; RFM quintile score; random,"68.7% of later revenue vs 62.4% (recency), 69.0% (RFM quintiles), 19.9% (random)"
+Which customer groups get which action,Marketing manager,K-Means segments S1-S4 (RFM),"RFM quintile score, same group size",Top segment = 16.4% of customers and 65.4% of later revenue (RFM-score group of same size: 66.7%)
+Which products to bundle or suggest together,Merchandiser,FP-Growth rules validated in period B,No suggestion (base rate of the suggested product),Valid rules lift the chance of the suggested product from 6.7% to 50.8% on average; 75.7% of period-B baskets had an open suggestion
+How much stock and staff to plan for the next four weeks,Purchasing and operations,Best tested model: calendar_regression_flat,Seasonal naive (same week last year),4-week-ahead RMSE +25.5% vs seasonal naive (Diebold-Mariano p = 0.58); no tested model beat the baseline

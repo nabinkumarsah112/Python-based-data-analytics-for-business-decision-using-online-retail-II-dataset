@@ -1,0 +1,5 @@
+segment,customers,median_recency_days,median_monetary,later_revenue,share_of_customers,share_of_later_revenue,suggested_action,same_size_group_by_rfm_score_share_of_later_revenue,random_group_of_same_size_share
+S1,859,24.0,5255.83,1791938.72,0.16393129770992365,0.6540841846835819,Retain and reward: protect the customers that drive revenue,0.6673762467113483,0.16393129770992365
+S2,1526,171.0,1451.1100000000001,503614.85,0.2912213740458015,0.18382688251571144,Win back: personal outreach before the autumn peak,,
+S3,756,32.0,637.685,273242.9,0.14427480916030536,0.0997377072509921,Grow: cross-sell and bundle suggestions,,
+S4,2099,322.0,292.01,170818.341,0.40057251908396946,0.0623512255497147,Low-cost reactivation only,,

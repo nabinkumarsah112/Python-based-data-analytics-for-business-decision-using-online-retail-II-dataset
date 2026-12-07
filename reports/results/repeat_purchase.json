@@ -1,0 +1,175 @@
+{
+  "train": {
+    "cutoff": "2011-06-06",
+    "customers": 4926,
+    "repeat_rate": 0.32927324401136826
+  },
+  "test": {
+    "cutoff": "2011-09-05",
+    "customers": 5240,
+    "repeat_rate": 0.433587786259542
+  },
+  "label_window_days": 91,
+  "features": [
+    "recency_days",
+    "frequency",
+    "monetary",
+    "tenure_days",
+    "purchases_last_90d",
+    "avg_basket_value",
+    "avg_basket_items",
+    "return_rate",
+    "n_products",
+    "is_uk"
+  ],
+  "cv": {
+    "logistic_regression": {
+      "best_params": {
+        "clf__C": 10
+      },
+      "cv_auc": 0.8186008042722112
+    },
+    "random_forest": {
+      "best_params": {
+        "max_depth": 8,
+        "min_samples_leaf": 20
+      },
+      "cv_auc": 0.8209614597427002
+    }
+  },
+  "best_model_by_cv": "random_forest",
+  "h4b": {
+    "best_model": "random_forest",
+    "auc_best": 0.7924536458135607,
+    "auc_best_ci95": [
+      0.78050642737341,
+      0.8048717110169122
+    ],
+    "auc_recency_baseline": 0.7637168085161915,
+    "auc_recency_ci95": [
+      0.7512144595493866,
+      0.7759151233853424
+    ],
+    "auc_rfm_quintile_baseline": 0.783798160424813,
+    "auc_difference_vs_recency": 0.0287368372973692,
+    "auc_difference_ci95": [
+      0.021445852372162275,
+      0.035969358695245424
+    ],
+    "auc_difference_vs_rfm": 0.008655485388747719,
+    "auc_difference_vs_rfm_ci95": [
+      0.003682113339903176,
+      0.013933501747497225
+    ],
+    "threshold": 0.7,
+    "bootstrap_resamples": 2000,
+    "supported": true,
+    "rule": "supported if the best model's AUC >= 0.70 and the 95% bootstrap interval of its AUC difference from the recency-only baseline lies above zero"
+  },
+  "auc_all_models": {
+    "logistic_regression": 0.7922854046448502,
+    "random_forest": 0.7924536458135607
+  },
+  "topk": [
+    {
+      "fraction": 0.1,
+      "scorer": "logistic_regression",
+      "contacted": 524,
+      "repeat_purchasers_captured": 481.0,
+      "precision": 0.9179,
+      "share_of_all_repeaters": 0.2117,
+      "revenue_captured": 1546428.87,
+      "share_of_later_revenue": 0.5645
+    },
+    {
+      "fraction": 0.1,
+      "scorer": "random_forest",
+      "contacted": 524,
+      "repeat_purchasers_captured": 486.0,
+      "precision": 0.9275,
+      "share_of_all_repeaters": 0.2139,
+      "revenue_captured": 1537312.5,
+      "share_of_later_revenue": 0.5611
+    },
+    {
+      "fraction": 0.1,
+      "scorer": "recency_only_baseline",
+      "contacted": 524,
+      "repeat_purchasers_captured": 406.0,
+      "precision": 0.7748,
+      "share_of_all_repeaters": 0.1787,
+      "revenue_captured": 1199987.66,
+      "share_of_later_revenue": 0.438
+    },
+    {
+      "fraction": 0.1,
+      "scorer": "rfm_quintile_baseline",
+      "contacted": 524,
+      "repeat_purchasers_captured": 474.0,
+      "precision": 0.9046,
+      "share_of_all_repeaters": 0.2086,
+      "revenue_captured": 1490372.5,
+      "share_of_later_revenue": 0.544
+    },
+    {
+      "fraction": 0.1,
+      "scorer": "random (mean of 1000 draws)",
+      "contacted": 524,
+      "repeat_purchasers_captured": 227.568,
+      "precision": 0.4343,
+      "share_of_all_repeaters": 0.1002,
+      "revenue_captured": 273963.0416,
+      "share_of_later_revenue": 0.1
+    },
+    {
+      "fraction": 0.2,
+      "scorer": "logistic_regression",
+      "contacted": 1048,
+      "repeat_purchasers_captured": 880.0,
+      "precision": 0.8397,
+      "share_of_all_repeaters": 0.3873,
+      "revenue_captured": 1946878.95,
+      "share_of_later_revenue": 0.7106
+    },
+    {
+      "fraction": 0.2,
+      "scorer": "random_forest",
+      "contacted": 1048,
+      "repeat_purchasers_captured": 881.0,
+      "precision": 0.8406,
+      "share_of_all_repeaters": 0.3878,
+      "revenue_captured": 1882790.15,
+      "share_of_later_revenue": 0.6872
+    },
+    {
+      "fraction": 0.2,
+      "scorer": "recency_only_baseline",
+      "contacted": 1048,
+      "repeat_purchasers_captured": 788.0,
+      "precision": 0.7519,
+      "share_of_all_repeaters": 0.3468,
+      "revenue_captured": 1709269.68,
+      "share_of_later_revenue": 0.6239
+    },
+    {
+      "fraction": 0.2,
+      "scorer": "rfm_quintile_baseline",
+      "contacted": 1048,
+      "repeat_purchasers_captured": 868.0,
+      "precision": 0.8282,
+      "share_of_all_repeaters": 0.382,
+      "revenue_captured": 1890970.91,
+      "share_of_later_revenue": 0.6902
+    },
+    {
+      "fraction": 0.2,
+      "scorer": "random (mean of 1000 draws)",
+      "contacted": 1048,
+      "repeat_purchasers_captured": 454.535,
+      "precision": 0.4337,
+      "share_of_all_repeaters": 0.2001,
+      "revenue_captured": 546146.4263,
+      "share_of_later_revenue": 0.1994
+    }
+  ]
+}

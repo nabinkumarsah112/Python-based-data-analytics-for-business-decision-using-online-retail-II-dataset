@@ -1,0 +1,9 @@
+column_name,nulls,distinct_values
+customer_id,243007,5942
+invoice_date,0,47635
+quantity,0,1057
+price,0,2807
+stock_code,0,5304
+country,0,43
+description,4382,5698
+invoice,0,53628

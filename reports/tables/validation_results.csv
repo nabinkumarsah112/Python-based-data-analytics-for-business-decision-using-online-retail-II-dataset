@@ -1,0 +1,12 @@
+check_name,passed,detail
+dates_within_source_period,True,min=2009-12-01 07:45:00 max=2011-12-09 12:50:00
+each_row_in_exactly_one_table,True,"distinct row_ids across outputs=1067371, raw=1067371"
+label_windows_do_not_overlap_and_fit_in_data,True,"train cutoff 2011-06-06, test cutoff 2011-09-05, label window 91 days, data end 2011-12-09"
+returns_only_cancellation_invoices,True,violations=0
+row_accounting,True,raw=1067371 sales=1003357 returns=17915 quarantine=46099
+sales_has_no_cancellation_invoices,True,violations=0
+sales_has_no_exact_duplicates,True,duplicate groups=0
+sales_has_no_non_product_codes,True,violations=0
+sales_positive_quantity_and_price,True,violations=0
+sheet_overlap_rows_all_have_a_twin,True,overlap rows without an identical first-sheet row: 0
+weekly_series_complete,True,"weeks=104 (expected 104); weeks without trading=2 (Christmas closure), outside closure window=0"

@@ -1,0 +1,59 @@
+{
+  "retention_targeting": [
+    {
+      "share_contacted": 0.1,
+      "customers_contacted": 524,
+      "model": "random_forest",
+      "model_precision": 0.9275,
+      "model_share_of_repeaters": 0.2139,
+      "model_revenue_captured": 1537312.5,
+      "model_share_of_later_revenue": 0.5611,
+      "recency_share_of_later_revenue": 0.438,
+      "rfm_quintile_share_of_later_revenue": 0.544,
+      "random_share_of_later_revenue": 0.1,
+      "model_vs_random_revenue_ratio": 5.6114,
+      "model_minus_recency_revenue": 337324.84,
+      "model_minus_rfm_quintile_revenue": 46940.0
+    },
+    {
+      "share_contacted": 0.2,
+      "customers_contacted": 1048,
+      "model": "random_forest",
+      "model_precision": 0.8406,
+      "model_share_of_repeaters": 0.3878,
+      "model_revenue_captured": 1882790.15,
+      "model_share_of_later_revenue": 0.6872,
+      "recency_share_of_later_revenue": 0.6239,
+      "rfm_quintile_share_of_later_revenue": 0.6902,
+      "random_share_of_later_revenue": 0.1994,
+      "model_vs_random_revenue_ratio": 3.4474,
+      "model_minus_recency_revenue": 173520.47,
+      "model_minus_rfm_quintile_revenue": -8180.76
+    }
+  ],
+  "segment_targeting": {
+    "top_segment_customer_share": 0.16393129770992365,
+    "top_segment_later_revenue_share": 0.6540841846835819,
+    "rfm_score_same_size_group_later_revenue_share": 0.6673762467113483
+  },
+  "forecast": {
+    "mean_weekly_revenue_test_period": 221972.22961538457,
+    "best_model_by_rmse": "seasonal_naive",
+    "seasonal_naive_mae": 35169.357826086954
+  },
+  "bundles": {
+    "valid_rules": 364,
+    "baskets_with_open_suggestion_b": 13808,
+    "share_baskets_with_open_suggestion_b": 0.757266644729626,
+    "mean_hit_rate_valid_rules_b": 0.5076558848863827,
+    "mean_base_rate_consequent_b": 0.06741692551169352,
+    "mean_lift_valid_rules_b": 9.696118033273178
+  },
+  "hypotheses": {
+    "H1": true,
+    "H2": true,
+    "H3": false,
+    "H4a": false,
+    "H4b": true
+  }
+}

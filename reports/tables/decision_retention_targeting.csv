@@ -1,0 +1,3 @@
+share_contacted,customers_contacted,model,model_precision,model_share_of_repeaters,model_revenue_captured,model_share_of_later_revenue,recency_share_of_later_revenue,rfm_quintile_share_of_later_revenue,random_share_of_later_revenue,model_vs_random_revenue_ratio,model_minus_recency_revenue,model_minus_rfm_quintile_revenue
+0.1,524,random_forest,0.9274809160305344,0.2139084507042253,1537312.5,0.5611418414834961,0.4380132766043803,0.5440080459544574,0.1000005696078126,5.6113864519393335,337324.8400000001,46940.0
+0.2,1048,random_forest,0.8406488549618321,0.3877640845070422,1882790.15,0.687246302816108,0.6239087601428507,0.6902324014337503,0.1993515380859868,3.447409081537541,173520.46999999997,-8180.760000000009

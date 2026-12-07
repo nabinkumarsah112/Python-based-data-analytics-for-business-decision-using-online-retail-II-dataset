@@ -1,0 +1,61 @@
+{
+  "reversed_invoices": 238,
+  "reversed_value": 236621.74999999994,
+  "share_of_sales_revenue": 0.012168290920924064,
+  "largest": [
+    {
+      "invoice": "541431",
+      "day": "2011-01-18",
+      "value": 77183.6,
+      "customer_id": 12346.0
+    },
+    {
+      "invoice": "556444",
+      "day": "2011-06-10",
+      "value": 38970.0,
+      "customer_id": 15098.0
+    },
+    {
+      "invoice": "570557",
+      "day": "2011-10-11",
+      "value": 7810.5599999999995,
+      "customer_id": 16029.0
+    },
+    {
+      "invoice": "513653",
+      "day": "2010-06-28",
+      "value": 7500.32,
+      "customer_id": 16754.0
+    },
+    {
+      "invoice": "529350",
+      "day": "2010-10-28",
+      "value": 6325.08,
+      "customer_id": 17450.0
+    }
+  ],
+  "weeks_most_affected": [
+    {
+      "week_no": 59,
+      "removed": 77183.6
+    },
+    {
+      "week_no": 79,
+      "removed": 40302.66
+    },
+    {
+      "week_no": 23,
+      "removed": 12982.040000000003
+    }
+  ],
+  "h4a_without_reversed_orders": {
+    "selected_model": "calendar_regression_flat",
+    "rmse_selected": 55594.150019365996,
+    "rmse_seasonal_naive": 44740.714935987264,
+    "rmse_change_pct": 24.258519558543657,
+    "p_two_sided": 0.602298731875174,
+    "supported": false
+  },
+  "primary_h4a_rmse_change_pct": 25.476348855695296,
+  "conclusion_unchanged": true
+}

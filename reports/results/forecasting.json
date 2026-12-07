@@ -1,0 +1,116 @@
+{
+  "weeks": 104,
+  "tuning_weeks": 78,
+  "test_weeks": [
+    79,
+    104
+  ],
+  "horizon_weeks": 4,
+  "origins_test": [
+    78,
+    100
+  ],
+  "tuning": {
+    "regression_variant": "calendar_regression_flat",
+    "holt_winters_variant": "holt_winters_daily_flat",
+    "selected_model_on_tuning_rmse": "calendar_regression_flat",
+    "table": [
+      {
+        "model": "seasonal_naive",
+        "n": 92,
+        "rmse": 36270.7,
+        "mae": 28297.42,
+        "mape_pct": 21.85,
+        "mase": 0.72,
+        "failed_fits": 0
+      },
+      {
+        "model": "calendar_regression_flat",
+        "n": 92,
+        "rmse": 44243.83,
+        "mae": 34334.83,
+        "mape_pct": 26.07,
+        "mase": 0.87,
+        "failed_fits": 0
+      },
+      {
+        "model": "calendar_regression_trend",
+        "n": 92,
+        "rmse": 65200.23,
+        "mae": 54174.26,
+        "mape_pct": 39.16,
+        "mase": 1.37,
+        "failed_fits": 0
+      },
+      {
+        "model": "holt_winters_daily_flat",
+        "n": 92,
+        "rmse": 77219.55,
+        "mae": 51548.32,
+        "mape_pct": 33.37,
+        "mase": 1.3,
+        "failed_fits": 0
+      },
+      {
+        "model": "holt_winters_daily_damped",
+        "n": 92,
+        "rmse": 78386.23,
+        "mae": 51974.87,
+        "mape_pct": 33.64,
+        "mase": 1.31,
+        "failed_fits": 0
+      }
+    ]
+  },
+  "annual_weekly_holt_winters": {
+    "estimable": false,
+    "message": "Cannot compute initial seasonals using heuristic method with less than two full seasonal cycles in the data.",
+    "note": "statsmodels needs two full seasonal cycles (104 weeks); the training window at the test origins is 78-100 weeks"
+  },
+  "h4a": {
+    "selected_model": "calendar_regression_flat",
+    "horizon": 4,
+    "n_origins": 23,
+    "rmse_selected": 55722.87732065676,
+    "rmse_seasonal_naive": 44409.06818602216,
+    "rmse_change_pct": 25.476348855695296,
+    "dm_statistic": 0.5643305546137646,
+    "p_two_sided": 0.5782379446336426,
+    "p_one_sided": 0.7108810276831787,
+    "supported": false,
+    "rule": "supported if the model selected on weeks 1-78 has lower 4-week-ahead RMSE than seasonal naive and the Diebold-Mariano p-value (two-sided) is below 0.05"
+  },
+  "metrics_all_horizons": {
+    "naive": {
+      "rmse": 62543.75,
+      "mae": 47539.66,
+      "mape_pct": 20.79,
+      "mase": 1.2
+    },
+    "moving_average_4w": {
+      "rmse": 57267.45,
+      "mae": 40561.76,
+      "mape_pct": 16.99,
+      "mase": 1.03
+    },
+    "seasonal_naive": {
+      "rmse": 44923.84,
+      "mae": 35169.36,
+      "mape_pct": 16.8,
+      "mase": 0.89
+    },
+    "calendar_regression_flat": {
+      "rmse": 53224.99,
+      "mae": 40841.91,
+      "mape_pct": 18.19,
+      "mase": 1.03
+    },
+    "holt_winters_daily_flat": {
+      "rmse": 57118.17,
+      "mae": 42636.74,
+      "mape_pct": 18.65,
+      "mase": 1.08
+    }
+  },
+  "test_period_revenue": 5771277.969999999
+}
